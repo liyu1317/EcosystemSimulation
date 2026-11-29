@@ -1,0 +1,7 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="EcosystemSimulation/EcosystemSimulation.vcxproj" Id="e35fc29a-e4b6-4ca9-81df-562ddae8b01f" />
+</Solution>
